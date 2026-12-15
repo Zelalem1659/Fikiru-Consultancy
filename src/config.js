@@ -4,9 +4,9 @@ export const site = {
   brand: 'Fikiru Consultancy',
   headline: 'Mechanical Engineer | HR Professional | Talent Acquisition & Recruitment Specialist',
   photo: '', // Path or URL to an approved professional photograph.
-  email: '',
-  linkedIn: '',
-  whatsApp: '', // Full https://wa.me/... URL.
+  email: 'fanafunfikru@gmail.com',
+  linkedIn: 'https://www.linkedin.com/in/fikru-tadesse-8632b3217/',
+  whatsApp: 'https://wa.me/251982533719', // Full https://wa.me/... URL.
   cv: '', // Path or URL to an approved downloadable CV.
   developer: {
     name: 'Zelalem Tewelde',
