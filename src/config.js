@@ -1,4 +1,5 @@
 // Review CV-derived information and obtain approval before publication.
+// Updated: Professional portrait added
 export const site = {
   name: 'Fikiru Tadesse',
   brand: 'Fikiru Consultancy',
