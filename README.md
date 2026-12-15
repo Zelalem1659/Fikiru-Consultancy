@@ -22,12 +22,12 @@ There is no backend, database, authentication, or form submission service.
 
 ## Content and approval
 
-All profile data and editable collections are in `src/config.js`. **Review and obtain approval before making this site public.** The current content intentionally omits unapproved personal contact details, a photograph, a CV, institutions, employer names, dates, responsibilities, and actual job listings. Services are explicitly identified as unconfirmed placeholders. No placeholder links pretend to be real contact or application links.
+All profile data and editable collections are in `src/config.js`. **Review and obtain approval before making this site public.** Education and career information has been added from the supplied CV for local review; the HR role's dates are still missing. Personal contact details, a photograph, the CV download, and actual job listings remain absent. Services are explicitly identified as unconfirmed placeholders. No placeholder links pretend to be real contact or application links.
 
 - Set `site.photo` to the path of an approved, optimized portrait, such as `/portrait.webp` after placing it in `public`. Until then, a labeled monogram is shown.
 - Set `site.email` to an approved email address, `site.linkedIn` to an approved profile URL, `site.whatsApp` to a full `https://wa.me/...` URL, and `site.cv` to the path or URL of an approved CV. Contact and download actions appear only when supplied.
 - Set `site.developer.linkedIn` to the developer's approved LinkedIn URL. The supplied GitHub username is already linked.
-- Update the `education` and `experience` arrays with approved institutions, dates, positions, employers, and responsibilities. The experience timeline expands to show details.
+- Review the CV-derived `education` and `experience` arrays and add the missing HR dates after confirmation. The experience timeline expands to show details.
 - Update or remove the `services` entries after confirming the offerings. The placeholder labels in `src/App.jsx` must also be updated when services are approved.
 - Add approved real listings to `opportunities`, for example:
 

@@ -1,4 +1,4 @@
-// Replace placeholders only with information approved for publication.
+// Review CV-derived information and obtain approval before publication.
 export const site = {
   name: 'Fikiru Tadesse',
   brand: 'Fikiru Consultancy',
@@ -26,8 +26,8 @@ export const expertise = [
 ]
 
 export const education = [
-  { degree: "Master's Degree", subject: 'Mechanical Engineering', institution: 'Institution and dates to be confirmed' },
-  { degree: "Bachelor's Degree", subject: 'Mechanical Engineering', institution: 'Institution and dates to be confirmed' },
+  { degree: 'Master of Science', subject: 'Manufacturing Engineering', institution: 'University of Gondar · Graduated February 2026; conferred March 2026' },
+  { degree: 'Bachelor of Science', subject: 'Mechanical and Manufacturing Engineering', institution: 'University of Gondar · Graduated July 2022' },
 ]
 
 export const services = [
@@ -41,10 +41,34 @@ export const services = [
 
 export const experience = [
   {
-    role: 'Professional experience',
-    employer: 'Employer and position to be added',
+    role: 'Human Resources Personnel',
+    employer: 'Afro Tsion Construction · Ethiopia',
     dates: 'Dates to be confirmed',
-    details: 'Responsibilities and career details will be shared once confirmed and approved.',
+    details: 'Supported recruitment, candidate screening and interview coordination for engineering, technical and site-operations teams. Managed onboarding documentation and personnel records, and supported employee relations.',
+  },
+  {
+    role: 'Graduate Research & Technical Mentor',
+    employer: 'University of Gondar · Gondar, Ethiopia',
+    dates: '2025–2026',
+    details: 'Mentored junior engineering students in analytical methods, experimental work and technical documentation. Applied quantitative evaluation methods to engineering research.',
+  },
+  {
+    role: 'Remote Client & Sales Representative',
+    employer: 'Dreamport · Remote',
+    dates: 'August 2025–December 2025',
+    details: 'Worked with North American and international clients on needs discovery and service solutions. Managed client pipelines, follow-ups and CRM records across time zones.',
+  },
+  {
+    role: 'Operations & People Manager',
+    employer: 'Family-Owned Commercial Enterprise · Gondar, Ethiopia',
+    dates: 'January 2015–December 2024',
+    details: 'Led hiring, onboarding, scheduling, training and daily supervision. Managed operational workflows, vendor negotiations and budgets.',
+  },
+  {
+    role: 'Industrial Engineering Intern',
+    employer: 'Gondar Malt Factory · Gondar, Ethiopia',
+    dates: 'February 2019–May 2019',
+    details: 'Worked with plant engineers and production teams to document workflows, monitor quality checkpoints and support efficiency reporting.',
   },
 ]
 
