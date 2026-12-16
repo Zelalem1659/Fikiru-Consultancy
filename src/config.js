@@ -6,7 +6,7 @@ export const site = {
   headline: 'Mechanical Engineer | HR Professional | Talent Acquisition & Recruitment Specialist',
   photo: '/fikiru-portrait.jpg', // Path or URL to an approved professional photograph.
   email: 'fanafunfikru@gmail.com',
-  linkedIn: 'https://www.linkedin.com/in/fikru-tadesse-8632b3217/',
+  linkedIn: 'https://www.linkedin.com/in/fikru-tadesse-tesfaye-550756384?utm_source=share_via&utm_content=profile&utm_medium=member_android',
   whatsApp: 'https://wa.me/251982533719', // Full https://wa.me/... URL.
   cv: '', // Path or URL to an approved downloadable CV.
   developer: {
