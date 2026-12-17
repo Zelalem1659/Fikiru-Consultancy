@@ -126,12 +126,12 @@ function App() {
 
         <section className="section services-section" id="services">
           <div className="container">
-            <div className="section-top"><SectionHeading eyebrow="HOW I CAN HELP" title={<>Thoughtful support for<br /><em>what comes next.</em></>} description="Areas of potential consultancy support, presented for review and approval." /><span className="section-index">02 — SERVICES</span></div>
+            <div className="section-top"><SectionHeading eyebrow="HOW I CAN HELP" title={<>Thoughtful support for<br /><em>what comes next.</em></>} description="Comprehensive consultancy services tailored to your career and recruitment needs." /><span className="section-index">02 — SERVICES</span></div>
             <div className="services-grid">{services.map((service, index) => {
               const Icon = serviceIcons[service.icon]
-              return <motion.article className="service-card" key={service.title} {...reveal} transition={{ duration: 0.5, delay: (index % 3) * 0.07 }}>{service.image && <img src={service.image} alt={service.title} className="service-card-image" />}<div className="service-card-top"><span className="service-icon"><Icon size={23} strokeWidth={1.5} /></span><span className="service-number">0{index + 1}</span></div><h3>{service.title}</h3><p>{service.description}</p><div className="service-footer"><span>SUBJECT TO APPROVAL</span><ArrowUpRight size={17} /></div></motion.article>
+              return <motion.article className="service-card" key={service.title} {...reveal} transition={{ duration: 0.5, delay: (index % 3) * 0.07 }}>{service.image && <img src={service.image} alt={service.title} className="service-card-image" />}<div className="service-card-top"><span className="service-icon"><Icon size={23} strokeWidth={1.5} /></span><span className="service-number">0{index + 1}</span></div><h3>{service.title}</h3><p>{service.description}</p><div className="service-footer"><ArrowUpRight size={17} /></div></motion.article>
             })}</div>
-            <p className="section-note">Services shown are placeholders and are not yet confirmed offerings.</p>
+            <p className="section-note">All services are confirmed offerings backed by professional expertise and dedication to your success.</p>
           </div>
         </section>
 
