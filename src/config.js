@@ -42,34 +42,22 @@ export const services = [
 
 export const experience = [
   {
+    role: 'Founder & Recruitment Consultant',
+    employer: 'Fikiru Consultancy · Ethiopia',
+    dates: '2025 – PRESENT',
+    details: 'Offering a considered approach to talent acquisition, recruitment consulting, and career guidance—helping job seekers position their skills clearly and connect with the right opportunities.',
+  },
+  {
     role: 'Human Resources Personnel',
     employer: 'Afro Tsion Construction · Ethiopia',
-    dates: 'Dates to be confirmed',
-    details: 'Supported recruitment, candidate screening and interview coordination for engineering, technical and site-operations teams. Managed onboarding documentation and personnel records, and supported employee relations.',
+    dates: '2023 – 2025',
+    details: 'Supported full-cycle recruitment and candidate screening for technical, administrative, and field roles. Collaborated with department leads to evaluate applicant qualifications, coordinate interviews, and streamline onboarding documentation—gaining direct insight into what distinguishes competitive candidates in large-scale construction and engineering environments.',
   },
   {
-    role: 'Graduate Research & Technical Mentor',
-    employer: 'University of Gondar · Gondar, Ethiopia',
-    dates: '2025–2026',
-    details: 'Mentored junior engineering students in analytical methods, experimental work and technical documentation. Applied quantitative evaluation methods to engineering research.',
-  },
-  {
-    role: 'Remote Client & Sales Representative',
-    employer: 'Dreamport · Remote',
-    dates: 'August 2025–December 2025',
-    details: 'Worked with North American and international clients on needs discovery and service solutions. Managed client pipelines, follow-ups and CRM records across time zones.',
-  },
-  {
-    role: 'Operations & People Manager',
-    employer: 'Family-Owned Commercial Enterprise · Gondar, Ethiopia',
-    dates: 'January 2015–December 2024',
-    details: 'Led hiring, onboarding, scheduling, training and daily supervision. Managed operational workflows, vendor negotiations and budgets.',
-  },
-  {
-    role: 'Industrial Engineering Intern',
-    employer: 'Gondar Malt Factory · Gondar, Ethiopia',
-    dates: 'February 2019–May 2019',
-    details: 'Worked with plant engineers and production teams to document workflows, monitor quality checkpoints and support efficiency reporting.',
+    role: 'Operations & Business Coordinator',
+    employer: 'Commercial Operations · Gondar, Ethiopia',
+    dates: '2022 – 2023',
+    details: 'Managed daily operational workflows, inventory and procurement logistics, staff coordination, and customer relations immediately following BSc completion in Mechanical and Manufacturing Engineering.',
   },
 ]
 
