@@ -32,12 +32,12 @@ export const education = [
 ]
 
 export const services = [
-  { title: 'Talent acquisition', description: 'A considered approach to connecting the right people with the right opportunities.', icon: 'users' },
-  { title: 'Recruitment consulting', description: 'Practical perspective for navigating recruitment and selection.', icon: 'compass' },
-  { title: 'Career guidance', description: 'Thoughtful guidance for taking the next step with greater clarity.', icon: 'path' },
-  { title: 'CV & resume review', description: 'A fresh perspective on presenting your experience and strengths.', icon: 'file' },
-  { title: 'Interview preparation', description: 'Support for approaching conversations with confidence and purpose.', icon: 'message' },
-  { title: 'Engineering talent recruitment', description: 'Bringing technical understanding to the search for engineering talent.', icon: 'settings' },
+  { title: 'Talent acquisition', description: 'A considered approach to connecting the right people with the right opportunities.', icon: 'users', image: '/talent-acquisition.png' },
+  { title: 'Recruitment consulting', description: 'Practical perspective for navigating recruitment and selection.', icon: 'compass', image: '/recruitment-consulting.png' },
+  { title: 'Career guidance', description: 'Thoughtful guidance for taking the next step with greater clarity.', icon: 'path', image: '/career-guidance.png' },
+  { title: 'CV & resume review', description: 'A fresh perspective on presenting your experience and strengths.', icon: 'file', image: '/cv-review.png' },
+  { title: 'Interview preparation', description: 'Support for approaching conversations with confidence and purpose.', icon: 'message', image: '/interview-preparation.png' },
+  { title: 'Engineering talent recruitment', description: 'Bringing technical understanding to the search for engineering talent.', icon: 'settings', image: '/engineering-recruitment.png' },
 ]
 
 export const experience = [
